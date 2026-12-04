@@ -1,0 +1,29 @@
+{
+  "slug": "nuvemshop-cashback-pix-resgate-fidelidade-br",
+  "name": "Nuvemshop Cashback PIX & Resgate Fidelidade BR",
+  "platform": "nuvemshop",
+  "niche": "Nuvemshop App Store • Retenção e Pós-Venda D2C",
+  "pitch_summary": "Automatiza a emissão de cashback em PIX real após a confirmação do webhook de pagamento, calculando margem líquida por SKU e gerando link de resgate via API de notificação.",
+  "price_display": "R$ 99,90/mês",
+  "actions": [
+    "calculate_cashback_margin",
+    "issue_pix_cashback",
+    "sync_customer_wallet"
+  ],
+  "sample_payload": {
+    "store_id": 984521,
+    "order_id": "ORD-2023-9912",
+    "payment_method": "pix",
+    "order_total_brl": 450.0,
+    "net_margin_percentage": 34.5,
+    "cashback_percentage": 5.0,
+    "customer_cpf": "123.456.789-00"
+  },
+  "scopes": [
+    "read_orders",
+    "write_orders",
+    "read_customers",
+    "write_customers"
+  ],
+  "payment_url": "https://buy.stripe.com/dRm5kFaoh6y65C40VJ9MY3K"
+}
